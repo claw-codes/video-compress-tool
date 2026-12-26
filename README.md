@@ -8,7 +8,11 @@
 
 Windows · macOS &nbsp;｜&nbsp; 本地处理，无需上传 &nbsp;｜&nbsp; 批量压缩，保留原片
 
-[获取程序](#获取程序) &nbsp; · &nbsp; [选择画质](#选择画质) &nbsp; · &nbsp; [使用图解](docs/guide.png) &nbsp; · &nbsp; [常见问题](#常见问题) &nbsp; · &nbsp; [从源码构建](#从源码构建)
+**[下载 Windows x64 版 · 52 MB](https://github.com/claw-codes/video-compress-tool/releases/download/v1.0.0/VideoCompress-1.0.0-Windows-x64.zip)** &nbsp;｜&nbsp; **[下载 macOS 版 · 41 MB](https://github.com/claw-codes/video-compress-tool/releases/download/v1.0.0/VideoCompress-1.0.0-macOS.zip)**
+
+<sub>v1.0.0 · ZIP 解压即用 · Apple 芯片需 Rosetta</sub>
+
+[安装说明](#安装说明) &nbsp; · &nbsp; [选择画质](#选择画质) &nbsp; · &nbsp; [使用图解](docs/guide.png) &nbsp; · &nbsp; [常见问题](#常见问题) &nbsp; · &nbsp; [从源码构建](#从源码构建)
 
 </div>
 
@@ -16,11 +20,14 @@ Windows · macOS &nbsp;｜&nbsp; 本地处理，无需上传 &nbsp;｜&nbsp; 批
 
 <p align="center"><sub>把分隔线拖过同一行小字，对比压缩前后的笔画。图中这批视频选择「高」后，预计从 249 MB 缩至 98.8 MB。</sub></p>
 
-## 获取程序
+## 安装说明
 
-**目前仅提供源码，尚未发布可直接运行的程序。** 请到 [Releases](https://github.com/claw-codes/video-compress-tool/releases) 查看后续发布的 Windows 和 Mac 压缩包。仓库的「Code → Download ZIP」下载的是源码。
+两个压缩包都包含程序、使用说明和 FFmpeg，无需另外安装编码器。请下载上方对应系统的 ZIP，GitHub 的「Source code」是源码。
 
-如需自行打包，请看[构建步骤](#从源码构建)。打包后的程序自带 FFmpeg，使用者无需单独安装编码器。
+- **Windows x64**：将 ZIP 完整解压，双击 `视频压缩小工具.exe`。界面依赖 WebView2 运行时。
+- **macOS**：解压后将整个 `视频压缩小工具.app` 拖入「应用程序」。主程序支持 Intel 和 Apple 芯片，内置 FFmpeg 为 Intel 版，Apple 芯片需 Rosetta。当前版本采用临时签名，未通过 Apple 公证。
+
+[查看 v1.0.0 发布说明](https://github.com/claw-codes/video-compress-tool/releases/tag/v1.0.0) · [下载 SHA-256 校验清单](https://github.com/claw-codes/video-compress-tool/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ## 选择画质
 
