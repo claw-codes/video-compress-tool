@@ -1,0 +1,26 @@
+# Local encoders, Wails output and release archives
+/bin/
+/build/bin/
+/frontend/wailsjs/
+/release/
+*.exe
+*.app/
+*.zip
+*.dmg
+*.msi
+*.syso
+*.part
+/VideoCompress
+/videocompress
+
+# frontend/dist/index.html is handwritten source, not generated.
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.p12
+*.key

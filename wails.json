@@ -1,0 +1,9 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "视频压缩小工具",
+  "outputfilename": "VideoCompress",
+  "frontend:install": "",
+  "frontend:build": "",
+  "author": { "name": "实战派" },
+  "info": { "companyName": "实战派", "productName": "视频压缩小工具", "productVersion": "1.0.0", "copyright": "实战派课程中心内部使用", "comments": "把课程视频压小" }
+}
